@@ -1,4 +1,4 @@
-# NCHU 1141 — 資管系在職碩專班 機器學習專題
+# NCHU 1141 — 資管系機器學習專題 : 基於大買家電商的商品分類預測
 
 > **電商商品多模態分類系統**
 > 整合文字（TF-IDF）、圖片（HOG + 色彩直方圖）與價格特徵，使用神經網路與傳統機器學習模型進行商品類別預測。
@@ -192,8 +192,10 @@ NCHU-114-ML/
     ├── 11_predict_single_product.py
     ├── 12_baseline_lookup_table.py
     ├── input/                        # 預測輸入資料
+    ├── raw_data/
+    │   ├── savesafe_products_*.csv   # 爬蟲資料（原始商品資訊）
+    │   └── images/                   # 商品圖片
     ├── output/
-    │   ├── images/                   # 商品圖片
     │   ├── models/                   # 訓練完成的模型檔案
     │   └── result_images/            # 訓練曲線、混淆矩陣等圖表
     ├── test_images/
